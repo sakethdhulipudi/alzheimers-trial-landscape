@@ -1,0 +1,48 @@
+decision_id,trials,participants,sponsor,why,year,ncts,category,category_v2
+1,1,73.0,Washington University School of Medicine,DIAN-TU announced the discontinuation of the DIAN-TU-001 OLE based on the status of the drug program and findings from an interim efficacy analysis and.,2020.0,NCT06424236,efficacy / futility,efficacy / futility
+2,1,1145.0,Novartis Pharmaceuticals,The study was terminated due to safety issues.,2017.0,NCT03131453,safety / benefit-risk,safety / benefit-risk
+3,1,25.0,Hoffmann-La Roche,Decision to terminate development of gantenerumab for treatment of people at risk for or at earliest stages of Alzheimer disease (AD) following results of a pre-planned analysis of safety \& efficacy of gantenerumab in Graduate I\&II (WN29922/WN39658).,2022.0,NCT05256134,other / unclassified,efficacy / futility
+4,3,1622.0,"Otsuka Pharmaceutical Development & Commercialization, Inc.","The AVP-786 program was discontinued, the recruitment was stopped and all participants are no longer being examined or receiving intervention.",2015.0,"NCT04408755, NCT04464564, NCT02446132",enrolment,"programme ended, no reason given"
+5,1,150.0,"Otsuka Pharmaceutical Co., Ltd.",It was difficult to secure enrollment of the targeted number of subjects.,2014.0,NCT02168920,enrolment,enrolment
+6,2,2206.0,"Filana Therapeutics, Inc.",Sponsor decision,2021.0,"NCT05026177, NCT05575076",no reason disclosed,"programme ended, no reason given"
+7,1,139.0,"Axsome Therapeutics, Inc.",Study AXS-05-AD-305 was terminated due to completion of overall program objectives.,2024.0,NCT06736509,programme objectives met,programme objectives met
+8,1,423.0,LeonaBio,"ATH-1017-AD-0203 was terminated after the Ph2/3 parent trial (LIFT-AD; NCT04488419) did not meet its primary endpoint, the GST score.",2021.0,NCT04886063,efficacy / futility,efficacy / futility
+9,1,60.0,Solvay Pharmaceuticals,The study was discontinued prematurely on 25 February 2008 due to slow enrollment,2005.0,NCT00160147,enrolment,enrolment
+10,4,3526.0,Hoffmann-La Roche,Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I\&II (WN29922/WN39658).,2018.0,"NCT04339413, NCT04374253, NCT03444870, NCT03443973",other / unclassified,efficacy / futility
+11,4,2693.0,Pfizer,"The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.",2008.0,"NCT00996918, NCT00676143, NCT00667810, NCT00998764",efficacy / futility,efficacy / futility
+12,3,740.0,Pfizer,See termination reason in detailed description.,2009.0,"NCT00912288, NCT00939783, NCT01066546",reason not in this field,reason not in this field
+13,1,0.0,Medical College of Wisconsin,PI has left institution,2008.0,NCT00743743,operational / administrative,operational / administrative
+14,1,2212.0,"Eisai Co., Ltd.","Due to an unfavorable risk-benefit ratio including no evidence of potential efficacy, and the adverse event profile of E2609 being worse than placebo.",2016.0,NCT02956486,efficacy / futility,efficacy / futility
+15,2,1177.0,vTv Therapeutics,Not due to safety but due to a lack of efficacy at the 5 mg azeliragon dose.,2015.0,"NCT02916056, NCT02080364",efficacy / futility,efficacy / futility
+16,1,216.0,Neurim Pharmaceuticals Ltd.,Treatment with 20 mg piromelatine did not demonstrate efficacy over treatment with placebo based on analysis with the ADAS-Cog 14 subscale and with other cognitive and neuropsychiatric parameters.,2022.0,NCT05267535,efficacy / futility,efficacy / futility
+17,1,297.0,H. Lundbeck A/S,Please see explanation in the Detailed Description field.,2004.0,NCT00857233,reason not in this field,reason not in this field
+18,2,2723.0,Biogen,Sponsor's Decision,2020.0,"NCT05310071, NCT04241068",no reason disclosed,"programme ended, no reason given"
+19,1,117.0,Tanabe Pharma Corporation,This study was terminated due to the benefit-risk balance of MT-4666.,2014.0,NCT02327182,safety / benefit-risk,safety / benefit-risk
+20,1,1099.0,Axovant Sciences Ltd.,Intepirdine did't meet primary efficacy endpoints in lead-in study RVT-101-3001,2016.0,NCT02586909,other / unclassified,efficacy / futility
+21,1,21.0,University of South Florida,Funding limitations and enrollment was too low.,2013.0,NCT01883648,enrolment,enrolment
+22,2,3940.0,AstraZeneca,"An independent assessment concluded the trial was not likely to meet the primary endpoint upon completion and therefore, trial stopped for futility",2014.0,"NCT02245737, NCT02783573",efficacy / futility,efficacy / futility
+23,1,26.0,Eli Lilly and Company,Insufficient scientific evidence that solanezumab would likely demonstrate a meaningful benefit to participants with prodromal AD as defined by study protocol.,2016.0,NCT02760602,efficacy / futility,efficacy / futility
+24,1,421.0,AstraZeneca,"As the feeder study (AZES) was stopped for futility after an independent assessment, this trial was also stopped.",2017.0,NCT02972658,efficacy / futility,efficacy / futility
+25,1,2129.0,Eli Lilly and Company,Solanezumab did not meet the study's primary endpoint.,2013.0,NCT01900665,efficacy / futility,efficacy / futility
+26,3,1768.0,Hoffmann-La Roche,"This study was discontinued due to an interim analysis in the BN29552 study, which indicated that Crenezumab was unlikely to meet its primary endpoint.",2016.0,"NCT03114657, NCT03491150, NCT02670083",efficacy / futility,efficacy / futility
+27,1,0.0,Cerecin,Study replaced with a new study,2022.0,NCT04187547,operational / administrative,operational / administrative
+28,2,3296.0,Biogen,Study was discontinued based on futility analysis done and not based on safety concerns. Follow-up visits and closing out study activities are completed,2015.0,"NCT02484547, NCT02477800",efficacy / futility,efficacy / futility
+29,1,2051.0,"Janssen Research & Development, LLC","Due to a pre-specified imbalance of deaths between treatment groups, the DSMB recommended early termination of the trial",2008.0,NCT00679627,safety / benefit-risk,safety / benefit-risk
+30,1,1457.0,Eli Lilly and Company,Solanezumab did not meet the primary endpoint in study H8A-MC-LZAX.,2010.0,NCT01127633,efficacy / futility,efficacy / futility
+31,2,514.0,Baxalta now part of Shire,The study was terminated because the first Phase 3 did not demonstrate efficacy on the co-primary endpoints. The known safety profile remained unchanged.,2012.0,"NCT01736579, NCT01524887",efficacy / futility,efficacy / futility
+32,2,1800.0,Myrexis Inc.,Myriad has discontinued the development of Flurizan.,2006.0,"NCT00322036, NCT00380276",other / unclassified,"programme ended, no reason given"
+33,1,0.0,Cerecin,Study never started. Study was redesgined.,,NCT01211782,operational / administrative,operational / administrative
+34,2,1792.0,GlaxoSmithKline,Based on preliminary parent study results,2007.0,"NCT00550420, NCT00490568",efficacy / futility,efficacy / futility
+35,3,1225.0,FORUM Pharmaceuticals Inc,Study has been suspended due to clinical hold.,2013.0,"NCT02004392, NCT01969136, NCT01969123",safety / benefit-risk,safety / benefit-risk
+36,1,163.0,Alzheon Inc.,Sponsor business decision,2024.0,NCT06304883,no reason disclosed,"programme ended, no reason given"
+37,1,33.0,Janssen Pharmaceutical K.K.,A decision was made to discontinue the study due to a change in the strategic direction of the company.,2002.0,NCT00287742,no reason disclosed,"programme ended, no reason given"
+38,1,177.0,"Intra-Cellular Therapies, Inc.",Pre-specified Interim Analysis Indicated Futility,2016.0,NCT02817906,efficacy / futility,efficacy / futility
+39,1,913.0,TauRx Therapeutics Management Ltd.,This study has been terminated for administrative reasons only.,2014.0,NCT02245568,operational / administrative,operational / administrative
+40,2,3534.0,Takeda,Lack of efficacy of the drug; no safety concern,2013.0,"NCT02284906, NCT01931566",efficacy / futility,efficacy / futility
+41,1,11.0,University of Zurich,Insufficient Recruitment,2015.0,NCT02353949,enrolment,enrolment
+42,1,0.0,"University of California, Los Angeles",Study withdrawn. No participants enrolled.,2018.0,NCT02317250,enrolment,enrolment
+43,1,557.0,"Janssen Research & Development, LLC",Change in benefit-risk profile for individuals with early sporadic Alzheimer Disease because of elevations in liver enzymes in subjects receiving atabecestat,2015.0,NCT02569398,safety / benefit-risk,safety / benefit-risk
+44,1,50.0,University of British Columbia,Dr. Rabheru left VCH last year and the study was cancelled according to his research coordinator.,2010.0,NCT00488670,other / unclassified,operational / administrative
+45,1,5.0,LuMind IDSC Foundation,Unable to recruit,2023.0,NCT06860373,enrolment,enrolment
+46,1,12.0,GE Healthcare,Changed focus of the program,2010.0,NCT01092546,no reason disclosed,"programme ended, no reason given"
+47,1,24.0,Novartis,The Principal Investigator left the clinic and there was no one who could take over this study.,2003.0,NCT00134953,operational / administrative,operational / administrative

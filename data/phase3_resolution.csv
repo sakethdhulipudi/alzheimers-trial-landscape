@@ -1,0 +1,184 @@
+query,tier,chembl_id,canonical,mechanism,action,pmids,atc,usan_stem,stem_note,basis
+galantamine,chembl_exact,CHEMBL659,GALANTAMINE,Acetylcholinesterase inhibitor,,,N06DA04,,,ChEMBL curated mechanism_of_action (no refs)
+rivastigmine,chembl_exact,CHEMBL636,RIVASTIGMINE,Cholinesterases; ACHE & BCHE inhibitor,,,N06DA03,-stigmine,USAN series: cholinesterase inhibitors (physostigmine type),ChEMBL curated mechanism_of_action (no refs)
+donepezil,chembl_exact,CHEMBL502,DONEPEZIL,Acetylcholinesterase inhibitor,,,N06DA02,-pezil,USAN series: acetylcholinesterase inhibitors used in the treatment of Alzheimer's disease,ChEMBL curated mechanism_of_action (no refs)
+memantine,chembl_exact,CHEMBL807,MEMANTINE,Glutamate [NMDA] receptor negative allosteric modulator,,,N06DX01,-mantine,USAN series: antivirals/antiparkinsonians (adamantane derivatives),ChEMBL curated mechanism_of_action (no refs)
+gantenerumab,chembl_exact,CHEMBL1743025,GANTENERUMAB,Amyloid-beta A4 protein binding agent,,21955818,,-mab,USAN series: monoclonal antibodies: fully human,ChEMBL curated mechanism_of_action with PubMed refs
+bapineuzumab,chembl_exact,CHEMBL2108576,BAPINEUZUMAB,Amyloid-beta A4 protein binding agent,,10932230,,-mab; -mab,USAN series: monoclonal antibodies: fully human; monoclonal antibodies: humanized,ChEMBL curated mechanism_of_action with PubMed refs
+dimebon,chembl_exact,CHEMBL589390,LATREPIRDINE,,,,,-pirdine,USAN series: serotonin 5-HT6 receptor inhibitors,no curated MoA or ATC; USAN stem -pirdine only
+avp-786,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+donanemab,chembl_exact,CHEMBL4297245,DONANEMAB,Amyloid-beta A4 protein disrupting agent,,33614890,N06DX05,-mab,USAN series: monoclonal antibodies,ChEMBL curated mechanism_of_action with PubMed refs
+karxt,combination,,,,,,,,,xanomeline + trospium; registry otherNames gives BMS-986510
+lecanemab,chembl_exact,CHEMBL3833321,LECANEMAB,Amyloid-beta A4 protein inhibitor,,25031633,N06DX04,-mab,USAN series: monoclonal antibodies,ChEMBL curated mechanism_of_action with PubMed refs
+brexpiprazole,chembl_exact,CHEMBL2105760,BREXPIPRAZOLE,Dopamine D2 receptor partial agonist; Serotonin 1a (5-HT1a) receptor partial agonist; Serotonin 2a (5-HT2a) receptor antagonist,,,N05AX16,-prazole,USAN series: antiulcer agents (benzimidazole derivatives),ChEMBL curated mechanism_of_action (no refs)
+solanezumab,chembl_exact,CHEMBL1743072,SOLANEZUMAB,Amyloid-beta A4 protein binding agent,,25880481,,-mab; -mab,USAN series: monoclonal antibodies: fully human; monoclonal antibodies: humanized,ChEMBL curated mechanism_of_action with PubMed refs
+axs-05,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+aducanumab,chembl_exact,CHEMBL3039540,ADUCANUMAB,Amyloid-beta A4 protein binding agent,,27582220,N06DX03,-mab,USAN series: monoclonal antibodies: fully human,ChEMBL curated mechanism_of_action with PubMed refs
+risperidone,chembl_exact,CHEMBL85,RISPERIDONE,Dopamine D2 receptor antagonist; Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist,,,N05AX08,,,ChEMBL curated mechanism_of_action (no refs)
+aricept,chembl_exact,CHEMBL1678,DONEPEZIL HYDROCHLORIDE,Acetylcholinesterase inhibitor,,,,-pezil,USAN series: acetylcholinesterase inhibitors used in the treatment of Alzheimer's disease,ChEMBL curated mechanism_of_action (no refs)
+aripiprazole,chembl_exact,CHEMBL1112,ARIPIPRAZOLE,Dopamine D2 receptor partial agonist; Serotonin 1a (5-HT1a) receptor partial agonist; Serotonin 2a (5-HT2a) receptor antagonist,,,N05AX12,-prazole,USAN series: antiulcer agents (benzimidazole derivatives),ChEMBL curated mechanism_of_action (no refs)
+rosiglitazone,chembl_exact,CHEMBL121,ROSIGLITAZONE,Peroxisome proliferator-activated receptor gamma agonist,,14642684,A10BG02,-glitazone,USAN series: peroxisome proliferator activiating receptor (PPAR) agonists (thiazolidene derivatives),ChEMBL curated mechanism_of_action with PubMed refs
+remternetug,chembl_exact,CHEMBL5095484,REMTERNETUG,,,,,,,identity confirmed; no mechanism in ChEMBL
+idalopirdine,chembl_exact,CHEMBL3286580,IDALOPIRDINE,Serotonin 6 (5-HT6) receptor antagonist,,25297016,,-pirdine,USAN series: serotonin 5-HT6 receptor inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+karx-ec,combination,,,,,,,,,xanomeline enteric-coated + trospium; registry gives BMS-986519
+buntanetap/posiphen,combination,,,,,,,,,combination product; components resolved separately
+huperzine a,chembl_exact,CHEMBL395280,HUPERZINE A,Acetylcholinesterase inhibitor,,22941287,,,,ChEMBL curated mechanism_of_action with PubMed refs
+lanabecestat,chembl_exact,CHEMBL3989948,LANABECESTAT,Beta-secretase 1 inhibitor,,29319935,,-nab-; -stat,USAN series: cannabinol derivatives; enzyme inhibitors: beta secretase inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+mpc-7869,chembl_exact,CHEMBL190083,TARENFLURBIL,Gamma-secretase modulator,,20558395,,,,ChEMBL curated mechanism_of_action with PubMed refs
+immune globulin intravenous,registry_then_chembl,CHEMBL1201599,HUMAN IMMUNOGLOBULIN G,"Replacement therapy, immunomodulatory effects",,,,,,ClinicalTrials.gov otherNames -> 'Gammagard Liquid' -> ChEMBL CHEMBL1201599; curated MoA
+crenezumab,chembl_exact,CHEMBL1743004,CRENEZUMAB,Amyloid-beta A4 protein inhibitor,,15087402,,-mab; -mab,USAN series: monoclonal antibodies: fully human; monoclonal antibodies: humanized,ChEMBL curated mechanism_of_action with PubMed refs
+trx0237,chembl_exact,CHEMBL4297221,HYDROMETHYLTHIONINE MESYLATE,,,,,,,identity confirmed; no mechanism in ChEMBL
+simufilam,chembl_exact,CHEMBL4650230,SIMUFILAM,Filamin-A positive modulator,,32920628,,-filam,USAN series: filamin A binders,ChEMBL curated mechanism_of_action with PubMed refs
+trontinemab,chembl_exact,CHEMBL5095377,TRONTINEMAB,,,,,-mab,USAN series: monoclonal antibodies,no curated MoA or ATC; USAN stem -mab only
+masitinib,chembl_exact,CHEMBL1908391,MASITINIB,Fibroblast growth factor receptor 3 inhibitor; Platelet-derived growth factor receptor inhibitor; Stem cell growth factor receptor inhibitor,,19541476; 19789626,L01EX06,-tinib,USAN series: tyrosine kinase inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+mirtazapine,chembl_exact,CHEMBL654,MIRTAZAPINE,Adrenergic receptor alpha-2 antagonist; Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist,,,N06AX11,-pine,USAN series: tricyclic compounds,ChEMBL curated mechanism_of_action (no refs)
+naproxen,chembl_exact,CHEMBL154,NAPROXEN,Cyclooxygenase inhibitor,,17521299; 17604186; 17607546; 17612049,G02CC02; M01AE02; M02AA12,,,ChEMBL curated mechanism_of_action with PubMed refs
+nabilone,chembl_exact,CHEMBL2218896,NABILONE,Cannabinoid CB1 receptor agonist,,,A04AD11,nab-,USAN series: cannabinol derivatives,ChEMBL curated mechanism_of_action (no refs)
+metformin,chembl_exact,CHEMBL1431,METFORMIN,Mitochondrial complex I (NADH dehydrogenase) inhibitor; Mitochondrial glycerol-3-phosphate dehydrogenase inhibitor,,23277337; 23358356; 24847880; 25017630,A10BA02,-formin,USAN series: hypoglycemics (phenformin type),ChEMBL curated mechanism_of_action with PubMed refs
+ginkgo biloba,chembl_exact,CHEMBL2108466,GINKGO,,,,N06DX02,,,no curated MoA; ATC N06DX02
+ly450139,chembl_exact,CHEMBL520733,SEMAGACESTAT,Gamma-secretase inhibitor,,19360898,,-stat,USAN series: enzyme inhibitors: gamma secretase inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+ly2062430,chembl_exact,CHEMBL1743072,SOLANEZUMAB,Amyloid-beta A4 protein binding agent,,25880481,,-mab; -mab,USAN series: monoclonal antibodies: fully human; monoclonal antibodies: humanized,ChEMBL curated mechanism_of_action with PubMed refs
+e2020,chembl_exact,CHEMBL1678,DONEPEZIL HYDROCHLORIDE,Acetylcholinesterase inhibitor,,,,-pezil,USAN series: acetylcholinesterase inhibitors used in the treatment of Alzheimer's disease,ChEMBL curated mechanism_of_action (no refs)
+e2814,chembl_exact,CHEMBL6068452,ETALANETUG,,,,,,,identity confirmed; no mechanism in ChEMBL
+drug evp-6124,unresolved,,,,,,,,,"ambiguous, rejected: hit adds ['encenicline']"
+estrogen,chembl_exact,CHEMBL592868,ESTROGEN,,,,,estr-,USAN series: estrogens,no curated MoA or ATC; USAN stem estr- only
+experimental alz-801,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+doxycycline,chembl_exact,CHEMBL1200699,DOXYCYCLINE,Bacterial 70S ribosome inhibitor; Matrix metalloproteinase 13 inhibitor; Matrix metalloproteinase 7 inhibitor; Matrix metalloproteinase 8 inhibitor; Matrix metalloproteinase-1 inhibitor,,17199549; 20370419; 20592239; 27246781,A01AB22; J01AA02,-cycline,USAN series: antibiotics (tetracycline derivatives),ChEMBL curated mechanism_of_action with PubMed refs
+cholinesterase inhibitor,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+cnp520,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+atomoxetine,chembl_exact,CHEMBL641,ATOMOXETINE,Norepinephrine transporter inhibitor,,,N06BA09,-oxetine,USAN series: antidepressants (fluoxetine type),ChEMBL curated mechanism_of_action (no refs)
+anavex2-73,chembl_exact,CHEMBL4594269,BLARCAMESINE HYDROCHLORIDE,,,,,-mesine,USAN series: sigma receptor ligands,no curated MoA or ATC; USAN stem -mesine only
+acp-204,literature_sourced,,ACP-001,selective 5-HT2A receptor inverse agonist/antagonist,,,,,,literature: PubMed 42208178 doi:10.1016/j.jpet.2026.104932
+azeliragon,chembl_exact,CHEMBL3989929,AZELIRAGON,Advanced glycosylation end product-specific receptor antagonist,,19616185; 24423155,,-ragon,USAN series: receptor for advanced glycation endproducts (RAGE) inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+ath-1017,chembl_exact,CHEMBL5095419,FOSGONIMETON,,,,,fos-; -meton,USAN series: phosphoro-derivatives; hepatocyte growth factor (HGF)-MET agonists,no curated MoA or ATC; USAN stem fos-; -meton only
+3aps,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+semaglutide,chembl_exact,CHEMBL2108724,SEMAGLUTIDE,Glucagon-like peptide 1 receptor agonist,,22918257; 24608440,A10BJ06,-tide,USAN series: peptides: glucagon-like peptide (GLP) analogs,ChEMBL curated mechanism_of_action with PubMed refs
+xaliproden,chembl_exact,CHEMBL1512580,XALIPRODEN,Serotonin 1a (5-HT1a) receptor agonist,,19508400; 27562704; 8314196,N07XX03,,,ChEMBL curated mechanism_of_action with PubMed refs
+escitalopram,chembl_exact,CHEMBL1508,ESCITALOPRAM,Serotonin transporter inhibitor,,,N06AB10,,,ChEMBL curated mechanism_of_action (no refs)
+xanomeline,chembl_exact,CHEMBL21536,XANOMELINE,Muscarinic acetylcholine receptor M1 agonist; Muscarinic acetylcholine receptor M4 agonist,,28141924,,-meline,USAN series: cholinergic agonists (arecoline derivatives used in treatment of Alzheimer's disease,ChEMBL curated mechanism_of_action with PubMed refs
+rvt-101,chembl_exact,CHEMBL1083390,INTEPIRDINE,Serotonin 6 (5-HT6) receptor antagonist,,18625457,,-pirdine,USAN series: serotonin 5-HT6 receptor inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+pioglitazone,chembl_exact,CHEMBL595,PIOGLITAZONE,Peroxisome proliferator-activated receptor gamma agonist,,,A10BG03,-glitazone,USAN series: peroxisome proliferator activiating receptor (PPAR) agonists (thiazolidene derivatives),ChEMBL curated mechanism_of_action (no refs)
+tricaprilin,chembl_exact,CHEMBL1406148,TRICAPRILIN,,,,,-pril-,USAN series: antihypertensives (ACE inhibitors),no curated MoA or ATC; USAN stem -pril- only
+trazodone,chembl_exact,CHEMBL621,TRAZODONE,Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; Serotonin transporter inhibitor,,,N06AX05,,,ChEMBL curated mechanism_of_action (no refs)
+vitamin e,chembl_exact,CHEMBL3989727,VITAMIN E,,,,A11HA03,,,no curated MoA; ATC A11HA03
+verubecestat,chembl_exact,CHEMBL3301601,VERUBECESTAT,Beta-secretase 1 inhibitor,,27807285; 27933948; 30093858,,-stat,USAN series: enzyme inhibitors: beta secretase inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+xanomeline/trospium chloride,combination,,,,,,,,,combination product; components resolved separately
+dexamethasone,chembl_exact,CHEMBL384467,DEXAMETHASONE,Glucocorticoid receptor agonist,,16891588; 16956592; 16971495,A01AC02; R01AD03; S02BA06; S03BA01; D07AB19; D10AA03; S01CB01; C05AA09; D07XB05; H02AB02; S01BA01,,,ChEMBL curated mechanism_of_action with PubMed refs
+dmb-i,registry_then_chembl,CHEMBL589390,LATREPIRDINE,,,,,,,ClinicalTrials.gov otherNames -> 'Latrepirdine' -> ChEMBL CHEMBL589390; identity only
+bupropion,chembl_exact,CHEMBL894,BUPROPION,Dopamine transporter inhibitor; Norepinephrine transporter inhibitor,,19497387,N06AX12,,,ChEMBL curated mechanism_of_action with PubMed refs
+caffeine,chembl_exact,CHEMBL113,CAFFEINE,Adenosine receptor antagonist,,15095008,N06BC01; D11AX26,,,ChEMBL curated mechanism_of_action with PubMed refs
+caprylic triglyceride,chembl_exact,CHEMBL1406148,TRICAPRILIN,,,,,-pril-,USAN series: antihypertensives (ACE inhibitors),no curated MoA or ATC; USAN stem -pril- only
+celecoxib,chembl_exact,CHEMBL118,CELECOXIB,Cyclooxygenase-2 inhibitor,,,M01AH01; L01XX33,-coxib,USAN series: cyclooxygenase-2 inhibitors,ChEMBL curated mechanism_of_action (no refs)
+citalopram,chembl_exact,CHEMBL549,CITALOPRAM,Serotonin transporter inhibitor,,,N06AB04,,,ChEMBL curated mechanism_of_action (no refs)
+avp-923,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+bpdo-1603,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+bifeprunox,chembl_exact,CHEMBL218166,BIFEPRUNOX,Dopamine D2 receptor partial agonist; Serotonin 1a (5-HT1a) receptor partial agonist,,18597078,,,,ChEMBL curated mechanism_of_action with PubMed refs
+ac-1204,chembl_exact,CHEMBL1406148,TRICAPRILIN,,,,,-pril-,USAN series: antihypertensives (ACE inhibitors),no curated MoA or ATC; USAN stem -pril- only
+active tdcs,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+agb101,literature_sourced,,,SV2A ligand; low-dose levetiracetam targeting hippocampal hyperactivity,,,,,,literature: PubMed 38356475 doi:10.1002/trc2.12446
+albumin 5,chembl_fuzzy_confirmed,CHEMBL1201451,ALBUMIN HUMAN,Bilirubin sequestering agent,,,,,,string correspondence: token sets correspond; mechanism via canonical name ALBUMIN HUMAN
+albumin 20,chembl_fuzzy_confirmed,CHEMBL1201451,ALBUMIN HUMAN,Bilirubin sequestering agent,,,,,,string correspondence: token sets correspond; mechanism via canonical name ALBUMIN HUMAN
+amyloid imaging,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+alzt-op1b,registry_then_chembl,CHEMBL521,IBUPROFEN,Cyclooxygenase inhibitor,,,,,,ClinicalTrials.gov otherNames -> 'Ibuprofen' -> ChEMBL CHEMBL521; curated MoA
+alzt-op1a,registry_then_chembl,CHEMBL428880,CROMOLYN,Unknown,,,,,,ClinicalTrials.gov otherNames -> 'Cromolyn' -> ChEMBL CHEMBL428880; curated MoA
+alum,unresolved,,,,,,,,,"ambiguous, rejected: hit adds ['extract', 'poison', 'precipitated']"
+alpha-tocopherol,chembl_exact,CHEMBL3989727,VITAMIN E,,,,A11HA03,,,no curated MoA; ATC A11HA03
+angiotensin ii receptor blocker and calcium channel blocker,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+ar1001,unresolved,,,,,,,,,not_found in ChEMBL
+atabecestat,chembl_exact,CHEMBL3916243,ATABECESTAT,Beta-secretase 1 inhibitor,,30134967; 32410694,,-stat,USAN series: enzyme inhibitors: beta secretase inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+active native estradiol + progesterone,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+123i -mibg spect ct,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+dha,unresolved,,,,,,,,,"ambiguous, rejected: hit adds ['paclitaxel']"
+dl-alpha-tocopherol,chembl_fuzzy_confirmed,CHEMBL49563,alpha-TOCHOPHEROL,,,,,,,string correspondence: spelling variant (0.909)
+combined metabolic activators,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+cor388,chembl_exact,CHEMBL5095230,ATUZAGINSTAT,,,,,-stat,USAN series: enzyme inhibitors,no curated MoA or ATC; USAN stem -stat only
+deep cervical lymphatic-venous anastomosis,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+deep cervical lymphatlc-venous anastomosis surgery,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+citalopram celexa,chembl_fuzzy_confirmed,CHEMBL1200781,CITALOPRAM HYDROBROMIDE,Serotonin transporter inhibitor,,,,,,string correspondence: token sets correspond; mechanism via canonical name CITALOPRAM HYDROBROMIDE
+collagen and maltodextrin,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+atorvastatin,chembl_exact,CHEMBL1487,ATORVASTATIN,HMG-CoA reductase inhibitor,,,C10AA05,-stat-,USAN series: enzyme inhibitors: antihyperlipidemics (HMG-CoA inhibitors),ChEMBL curated mechanism_of_action (no refs)
+exv-802,combination,,,,,,,,,dextromethorphan + EXV-801 (deramciclane); per registry otherNames
+estradiol,chembl_exact,CHEMBL135,ESTRADIOL,Estrogen receptor alpha agonist,,,G03CA03,estr-,USAN series: estrogens,ChEMBL curated mechanism_of_action (no refs)
+iti-007,chembl_exact,CHEMBL3306803,LUMATEPERONE,Dopamine D2 receptor antagonist; Serotonin 2a (5-HT2a) receptor antagonist; Serotonin transporter inhibitor,,24559051; 25120104,N05AD10,-perone,USAN series: antianxiety agents/neuroleptics (4'-fluoro-4-piperidinobutyrophenone derivatives),ChEMBL curated mechanism_of_action with PubMed refs
+elontril,unresolved,,,,,,,,,not_found in ChEMBL
+es-citalopram,chembl_fuzzy_confirmed,CHEMBL1200781,CITALOPRAM HYDROBROMIDE,Serotonin transporter inhibitor,,,,,,string correspondence: token sets correspond; mechanism via canonical name CITALOPRAM HYDROBROMIDE
+hydralazine,chembl_exact,CHEMBL276832,HYDRALAZINE,Unknown,,,C02DB02,-dralazine; -lazine,"USAN series: antihypertensives (hydrazine-phthalazines); antiarrhythmic/antianginal/antihypertensive agents, phthalazine like structure",ChEMBL curated mechanism_of_action (no refs)
+icosapent ethyl,chembl_exact,CHEMBL2095209,ICOSAPENT ETHYL,Unknown,,,,,,ChEMBL curated mechanism_of_action (no refs)
+gv1001,chembl_exact,CHEMBL2108308,TERTOMOTIDE,,,,,-tide,USAN series: peptides,no curated MoA or ATC; USAN stem -tide only
+haloperidol,chembl_exact,CHEMBL54,HALOPERIDOL,D2-like dopamine receptor inverse agonist; Serotonin 2a (5-HT2a) receptor antagonist,,17015232,N05AD01,,,ChEMBL curated mechanism_of_action with PubMed refs
+gv-971,chembl_exact,CHEMBL4650397,GV-971,Unknown,,32928279,,,,ChEMBL curated mechanism_of_action with PubMed refs
+ginkgo biloba and donepezil,unresolved,,,,,,,,,"ambiguous, rejected: query missing ['biloba', 'donepezil']"
+gnrh,chembl_exact,CHEMBL1200511,GONADORELIN ACETATE,Gonadotropin-releasing hormone receptor agonist,,,,-relin,USAN series: prehormones or hormone-release stimulating peptides,ChEMBL curated mechanism_of_action (no refs)
+guanfacine,chembl_exact,CHEMBL862,GUANFACINE,Adrenergic receptor alpha-2 agonist,,,C02AC02,guan-,USAN series: antihypertensives (guanidine derivatives),ChEMBL curated mechanism_of_action (no refs)
+folate,chembl_exact,CHEMBL1622,FOLIC ACID,,,,V04CX02; B03BB01; B03BB51,,,no curated MoA; ATC V04CX02; B03BB01; B03BB51
+exv-801,registry_then_chembl,CHEMBL2104698,DERAMCICLANE,,,,,,,ClinicalTrials.gov otherNames -> 'deramciclane' -> ChEMBL CHEMBL2104698; identity only
+estrogen and progesterone,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+evp-6124,chembl_exact,CHEMBL2151572,ENCENICLINE,Neuronal acetylcholine receptor protein alpha-7 subunit partial agonist,,22085888; 26044974,,-nicline,USAN series: nicotinic acetylcholine receptor partial agonists/agonists,ChEMBL curated mechanism_of_action with PubMed refs
+epigallocatechin-gallate,chembl_fuzzy_confirmed,CHEMBL297453,EPIGALOCATECHIN GALLATE,,,,,,,string correspondence: spelling variant (0.978)
+ena713,unresolved,,,,,,,,,"ambiguous, rejected: hit adds ['rivastigmine']"
+elenbecestat,chembl_exact,CHEMBL4204869,ELENBECESTAT,Beta-secretase 1 inhibitor,,25621019,,-stat,USAN series: enzyme inhibitors: beta secretase inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+dronabinol,chembl_exact,CHEMBL465,DRONABINOL,Cannabinoid CB1 receptor agonist,,16570099,A04AD10,-nab-,USAN series: cannabinol derivatives,ChEMBL curated mechanism_of_action with PubMed refs
+ne3107,chembl_exact,CHEMBL4297284,BEZISTERIM,,,,,-ster-,"USAN series: steroids (androgens, anabolics)",no curated MoA or ATC; USAN stem -ster- only
+multivitamin,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+modafinil,chembl_exact,CHEMBL1373,MODAFINIL,Dopamine transporter inhibitor,,11222668,N06BA07,,,ChEMBL curated mechanism_of_action with PubMed refs
+mt-4666,chembl_exact,CHEMBL2151572,ENCENICLINE,Neuronal acetylcholine receptor protein alpha-7 subunit partial agonist,,22085888; 26044974,,-nicline,USAN series: nicotinic acetylcholine receptor partial agonists/agonists,ChEMBL curated mechanism_of_action with PubMed refs
+mlc 901,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+medroxyprogesterone,chembl_exact,CHEMBL717,MEDROXYPROGESTERONE ACETATE,Progesterone receptor agonist,,,L02AB02; G03AC06; G03DA02,-gest-; -ster-; -terone,"USAN series: progestins; steroids (androgens, anabolics); antiandrogens",ChEMBL curated mechanism_of_action (no refs)
+masupirdine,chembl_exact,CHEMBL4117187,MASUPIRDINE,Serotonin 6 (5-HT6) receptor antagonist,,29847336,,-pirdine,USAN series: serotonin 5-HT6 receptor inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+methylphenidate,chembl_exact,CHEMBL796,METHYLPHENIDATE,Dopamine transporter inhibitor; Norepinephrine transporter inhibitor,,23284812,N06BA04,,,ChEMBL curated mechanism_of_action with PubMed refs
+melatonin,chembl_exact,CHEMBL45,MELATONIN,Melatonin receptor agonist,,,N05CH01,,,ChEMBL curated mechanism_of_action (no refs)
+indomethacin,chembl_exact,CHEMBL6,INDOMETHACIN,Cyclooxygenase inhibitor,,,C01EB03; M02AA23; M01AB51; S01BC01; M01AB01,,,ChEMBL curated mechanism_of_action (no refs)
+inm-176,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+lecozotan,chembl_exact,CHEMBL372205,LECOZOTAN,Serotonin 1a (5-HT1a) receptor antagonist,,15951399,,-zotan,USAN series: 5-HT1A receptor agonists/antagonists acting primarily as neuroprotectors,ChEMBL curated mechanism_of_action with PubMed refs
+lmtm,unresolved,,,,,,,,,"ambiguous, rejected: hit adds ['hydromethylthionine']"
+levetiracetam,chembl_exact,CHEMBL1286,LEVETIRACETAM,Synaptic vesicle glycoprotein 2A modulator; Voltage-gated N-type calcium channel alpha-1B subunit blocker,,,N03AX14,-racetam,"USAN series: nootropic agents (learning, cognitive enhancers), piracetam type",ChEMBL curated mechanism_of_action (no refs)
+longevinex resveratrol,chembl_fuzzy_confirmed,CHEMBL165,RESVERATROL,,,,,,,string correspondence: token sets correspond
+long-chain triglyceride,not_a_drug,,,,,,,,,comparator vehicle; registry otherNames gives sunflower oil + maltodextrin
+immunoglobulin,chembl_fuzzy_confirmed,CHEMBL1201599,HUMAN IMMUNOGLOBULIN G,"Replacement therapy, immunomodulatory effects",,,,,,string correspondence: token sets correspond; mechanism via canonical name HUMAN IMMUNOGLOBULIN G
+insulin,chembl_exact,CHEMBL1201631,INSULIN HUMAN,Insulin receptor agonist,,,A10AF01; A10AC01; A10AD01; A10AB01; A10AE01,,,ChEMBL curated mechanism_of_action (no refs)
+raloxifene,chembl_exact,CHEMBL81,RALOXIFENE,Estrogen receptor beta modulator; Estrogen receptor modulator,,,G03XC01,-ifene,USAN series: antiestrogens of the clomifene and tamoxifen groups,ChEMBL curated mechanism_of_action (no refs)
+precision medicine approach,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+pm012,unresolved,,,,,,,,,not_found in ChEMBL
+quetiapine,chembl_exact,CHEMBL716,QUETIAPINE,Dopamine D2 receptor antagonist; Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist,,,N05AH04,-pine; -tiapine,USAN series: tricyclic compounds; antipsychotics (dibenzothiazepine derivatives),ChEMBL curated mechanism_of_action (no refs)
+prednisone,chembl_exact,CHEMBL635,PREDNISONE,Glucocorticoid receptor agonist,,22850902,A07EA03; H02AB07,pred-,USAN series: prednisone and prednisolone derivatives,ChEMBL curated mechanism_of_action with PubMed refs
+neramexane,chembl_exact,CHEMBL2110954,NERAMEXANE,Glutamate [NMDA] receptor antagonist; Neuronal acetylcholine receptor; alpha9/alpha10 antagonist,,21223542,,,,ChEMBL curated mechanism_of_action with PubMed refs
+perphenazine trilafon,chembl_fuzzy_confirmed,CHEMBL567,PERPHENAZINE,Dopamine D2 receptor antagonist,,11873706; 15007534; 7508675; 7828655,,,,string correspondence: token sets correspond; mechanism via canonical name PERPHENAZINE
+pimavanserin,chembl_exact,CHEMBL2111101,PIMAVANSERIN,Serotonin 2a (5-HT2a) receptor inverse agonist,,16469866; 7806373,N05AX17,-anserin,USAN series: serotonin 5-HT2 receptor antagonists,ChEMBL curated mechanism_of_action with PubMed refs
+nilotinib be,chembl_fuzzy_confirmed,CHEMBL255863,NILOTINIB,Bcr/Abl fusion protein inhibitor; Tyrosine-protein kinase ABL inhibitor,,,,,,string correspondence: token sets correspond; mechanism via canonical name NILOTINIB
+neurocognitive testing,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+octohydroaminoacridine,unresolved,,,,,,,,,"ambiguous, rejected: hit adds ['octahydroaminoacridine']"
+oligo-mannurarate,literature_sourced,,,marine acidic oligosaccharide; mechanism contested (gut microbiota remodelling proposed),,,,,,"literature: PubMed 32444548 doi:10.3233/JAD-200210 (editorial, hypothesis)"
+omega-3,chembl_exact,CHEMBL4298065,OMEGA-3 FATTY ACIDS,,,,A05BA10,,,no curated MoA; ATC A05BA10
+nilvadipine,chembl_exact,CHEMBL517427,NILVADIPINE,Voltage-gated L-type calcium channel blocker,,21170472,C08CA10,-dipine; -pine,"USAN series: phenylpyridine vasodilators, (nifedipine type); tricyclic compounds",ChEMBL curated mechanism_of_action with PubMed refs
+sertraline,chembl_exact,CHEMBL809,SERTRALINE,Serotonin transporter inhibitor,,,N06AB06,-traline,USAN series: selective serotonin reuptake inhibitors (SSRI),ChEMBL curated mechanism_of_action (no refs)
+semagludtide,unresolved,,,,,,,,,not_found in ChEMBL
+semagacestat,chembl_exact,CHEMBL520733,SEMAGACESTAT,Gamma-secretase inhibitor,,19360898,,-stat,USAN series: enzyme inhibitors: gamma secretase inhibitors,ChEMBL curated mechanism_of_action with PubMed refs
+rotigotine,chembl_exact,CHEMBL1303,ROTIGOTINE,D2-like dopamine receptor agonist,,,N04BC09,,,ChEMBL curated mechanism_of_action (no refs)
+rofecoxib,chembl_exact,CHEMBL122,ROFECOXIB,Cyclooxygenase-2 inhibitor,,,M01AH02,-coxib,USAN series: cyclooxygenase-2 inhibitors,ChEMBL curated mechanism_of_action (no refs)
+resveratrol with glucose,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+rifampin,chembl_exact,CHEMBL374478,RIFAMPIN,Bacterial DNA-directed RNA polymerase inhibitor,,11290327; 20185278; 4942761,J04AB02,-pin; rifa-,USAN series: tricyclic compounds; antibiotics (rifamycin derivatives),ChEMBL curated mechanism_of_action with PubMed refs
+rifampicin,chembl_exact,CHEMBL374478,RIFAMPIN,Bacterial DNA-directed RNA polymerase inhibitor,,11290327; 20185278; 4942761,J04AB02,-pin; rifa-,USAN series: tricyclic compounds; antibiotics (rifamycin derivatives),ChEMBL curated mechanism_of_action with PubMed refs
+real ct,not_a_drug,,,,,,,,,"reclassified: device, procedure, imaging or assessment"
+rg6289,unresolved,,,,,,,,,not_found in ChEMBL
+piromelatine,chembl_exact,CHEMBL4297523,PIROMELATINE,Melatonin receptor agonist,,24486392,,,,ChEMBL curated mechanism_of_action with PubMed refs
+t3d-959,chembl_exact,CHEMBL3545176,DB959,Peroxisome proliferator-activated receptor delta agonist; Peroxisome proliferator-activated receptor gamma agonist,,,,,,ChEMBL curated mechanism_of_action (no refs)
+testosterone,chembl_exact,CHEMBL386630,TESTOSTERONE,Androgen Receptor agonist,,,G03BA03,-ster-; -terone,"USAN series: steroids (androgens, anabolics); antiandrogens",ChEMBL curated mechanism_of_action (no refs)
+talsaclidine,chembl_exact,CHEMBL2111051,TALSACLIDINE,Muscarinic acetylcholine receptor M1 agonist; Muscarinic acetylcholine receptor M2 partial agonist; Muscarinic acetylcholine receptor M3 partial agonist,,10188789,,-clidine,USAN series: muscarinic receptor agonists/antagonists,ChEMBL curated mechanism_of_action with PubMed refs
+simvastatin,chembl_exact,CHEMBL1064,SIMVASTATIN,HMG-CoA reductase inhibitor,,,C10AA01,-stat-,USAN series: enzyme inhibitors: antihyperlipidemics (HMG-CoA inhibitors),ChEMBL curated mechanism_of_action (no refs)
+sk-pc-b70m,unresolved,,,,,,,,,"ambiguous, rejected: no hit"
+tylex,unresolved,,,,,,,,,not_found in ChEMBL
+thalidomide,chembl_exact,CHEMBL468,THALIDOMIDE,CRL4(CRBN) E3 ubiquitin ligase inhibitor,,22552008; 25043012,L04AX02,-domide,USAN series: thalidomide derivatives,ChEMBL curated mechanism_of_action with PubMed refs
+tramiprosate,chembl_exact,CHEMBL149082,TRAMIPROSATE,Amyloid-beta A4 protein stabiliser,,19616185; 28435985,,,,ChEMBL curated mechanism_of_action with PubMed refs
+tributyrin,chembl_exact,CHEMBL118722,TRIBUTYRIN,,,,,,,identity confirmed; no mechanism in ChEMBL
+suvorexant,chembl_exact,CHEMBL1083659,SUVOREXANT,Orexin receptor antagonist,,,N05CJ01,,,ChEMBL curated mechanism_of_action (no refs)
+vitamin b6,chembl_exact,CHEMBL1364,PYRIDOXINE,Supplement,,,A11HA02,,,ChEMBL curated mechanism_of_action (no refs)
+vitamin b12,chembl_exact,CHEMBL2110563,CYANOCOBALAMIN,Diagnostic agent; Supplement,,,B03BA51; B03BA01,,,ChEMBL curated mechanism_of_action (no refs)
+valproate,chembl_exact,CHEMBL109,VALPROIC ACID,Succinate semialdehyde dehydrogenase inhibitor,,10812195,N03AG01,,,ChEMBL curated mechanism_of_action with PubMed refs
+wujia yizhi,unresolved,,,,,,,,,not_found in ChEMBL
+vp4896,unresolved,,,,,,,,,not_found in ChEMBL
+vitamin d,chembl_exact,CHEMBL1536,ERGOCALCIFEROL,Vitamin D receptor agonist,,16949927; 17218095; 17519354,A11CC01,-calci-,USAN series: vitamin D analogs,ChEMBL curated mechanism_of_action with PubMed refs
+xanamem,chembl_exact,CHEMBL6068050,EMESTEDASTAT,,,,,-stat,USAN series: enzyme inhibitors,no curated MoA or ATC; USAN stem -stat only
+xtr006,not_a_drug,,,,,,,,,tau PET tracer; registry otherNames gives [18F]MK 6240 / florquinitau
+zolpidem,chembl_exact,CHEMBL911,ZOLPIDEM,GABA A receptor alpha-1/beta-1/gamma-2 positive allosteric modulator,,,N05CF02,-pidem,USAN series: hypnotics/sedatives (zolpidem type),ChEMBL curated mechanism_of_action (no refs)
+zoplicone,unresolved,,,,,,,,,not_found in ChEMBL
+zydena + donepezil or,combination,,,,,,,,,combination product (udenafil + donepezil); matched donepezil only -- corrected

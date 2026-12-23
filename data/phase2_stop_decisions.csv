@@ -1,0 +1,73 @@
+decision_id,trials,participants,sponsor,why,ncts,category,cat_v2
+1,1,0.0,Sanofi,Slow recruitment,NCT02667496,enrolment,enrolment
+2,1,0.0,Columbia University,18F-THK5351 was reported non-specific binding of MAO receptors.,NCT03024944,own futility / lack of efficacy,own futility / lack of efficacy
+3,1,105.0,Capital Medical University,"Due to the inability to complete subject enrollment and follow-up as originally scheduled, coupled with funding shortages and overall strategic adjustments from the sponsor, the study was terminated on November 12, 2024.",NCT05670912,sponsor ran out of money or closed,sponsor ran out of money or closed
+4,1,123.0,Asceneuron S.A.,Strategic decision,NCT06677203,no reason given,no reason given
+5,1,14.0,reMYND,Due to the event of repeated elevated transaminase levels in one subject - elevated ALT/AST up to 6x ULN in the absence of any other potential underlying cause - we have decided to terminate the study.,NCT05478031,safety / benefit-risk,safety / benefit-risk
+6,1,8.0,NeuroSense Therapeutics Ltd.,Company will improve study desig,NCT06185543,operational / administrative,operational / administrative
+7,1,0.0,Hope Biosciences LLC,Due to COVID 19 Pandemic,NCT04228666,COVID disruption,COVID disruption
+8,1,192.0,Hoffmann-La Roche,Decision to terminate development of Gantenerumab for treatment of prodromal/mild/early-stage Alzheimer's disease following results of a pre-planned analysis of the safety and efficacy of Gant in Graduate I\&II (WN29922/WN39658).,NCT04592341,collateral: another study's readout,collateral: another study's readout
+9,1,43.0,vTv Therapeutics,for business reasons,NCT03980730,no reason given,no reason given
+10,1,526.0,Pfizer,See termination reason in detailed description.,NCT00895895,other / unclassified,reason not in this field
+11,1,4.0,"Samus Therapeutics, Inc.",Samus Therapeutics company closure,NCT04311515,sponsor ran out of money or closed,sponsor ran out of money or closed
+12,1,112.0,Vivoryon Therapeutics N.V.,It has been made the strategic decision to terminate the study. This decision to terminate the study early is not being made for safety reasons.,NCT03919162,other / unclassified,no reason given
+13,1,29.0,Aleksandra Stark,Stability of investigational product could not be established.,NCT03062449,operational / administrative,operational / administrative
+14,1,85.0,"Rock Creek Pharmaceuticals, Inc.",Administrative status of active ingredient anatabine,NCT01669876,operational / administrative,operational / administrative
+15,1,40.0,Ipsen,Inability to recruit sufficient number of patients,NCT00500500,enrolment,enrolment
+16,1,0.0,Brendan Lucey,"Study was terminated due to enrollment difficulties and the inability to obtain necessary study supplies. Five participants signed consent; however, no one was randomized. The study was officially terminated with the funding source on 10/04/2023.",NCT05728736,enrolment,enrolment
+17,1,30.0,Seoul National University Hospital,SNUH-NM-333 ligand effect was judged to be insufficient.,NCT02149017,own futility / lack of efficacy,own futility / lack of efficacy
+18,1,62.0,Pfizer,"The study was terminated on August 6, 2012, because 2 large Phase 3 studies showed no clinical benefit. This decision was not based on any new safety concerns.",NCT00916617,collateral: another study's readout,collateral: another study's readout
+19,1,0.0,"Tammie L. S. Benzinger, MD, PhD",Problems with contracts .,NCT02707978,operational / administrative,operational / administrative
+20,1,70.0,Eisai Inc.,This study was terminated early by the sponsor on the recommendation of an independent data safety monitoring board following review of unblinded data from the Phase 3 studies E2609-G000-301 (NCT02956486) and E2609-G000-302 (NCT03036280).,NCT02322021,collateral: another study's readout,collateral: another study's readout
+21,1,12.0,GlaxoSmithKline,Slow recruitment,NCT00334568,enrolment,enrolment
+22,1,99.0,Merck Sharp & Dohme LLC,Voluntarily terminated due to benefit/risk assessment,NCT05602727,safety / benefit-risk,safety / benefit-risk
+23,1,46.0,"Shanghai Hengrui Pharmaceutical Co., Ltd.","Based on the adjustment of the sponsor's R\&D strategy, it is decided to terminate this study in advance.",NCT06199037,no reason given,no reason given
+24,1,119.0,"TrueBinding, Inc.",Resource Constraints,NCT05476783,sponsor ran out of money or closed,sponsor ran out of money or closed
+25,1,654.0,Biogen,The study (NCT03352557) was terminated based on lack of efficacy following the placebo-controlled period readout.,NCT03352557,collateral: another study's readout,collateral: another study's readout
+26,1,197.0,Alector Inc.,Parent study failed to meet the primary endpoint and there were no treatment effects that favored AL002 on secondary clinical and functional endpoints.,NCT05744401,collateral: another study's readout,collateral: another study's readout
+27,1,369.0,Merck Sharp & Dohme LLC,Termination Notes: Business reason,NCT06721156,other / unclassified,no reason given
+28,1,90.0,"Filana Therapeutics, Inc.",Sponsor Decision,NCT05352763,no reason given,no reason given
+29,1,364.0,AbbVie,Discontinued because of lack of efficacy in the parent study (Study M15-566; NCT02880956).,NCT03712787,collateral: another study's readout,collateral: another study's readout
+30,1,12.0,Spinogenix,patients treated on compassionate use program,NCT06833281,operational / administrative,operational / administrative
+31,1,0.0,"Seelos Therapeutics, Inc.",Sponsor Decision,NCT05332678,no reason given,no reason given
+32,1,10.0,Hillel Grossman,difficulty with enrollment due to pandemic.,NCT02033941,COVID disruption,COVID disruption
+33,1,367.0,GlaxoSmithKline,The study was terminated early due to meeting pre-specified efficacy futility criteria at planned interim analysis.,NCT06079190,own futility / lack of efficacy,own futility / lack of efficacy
+34,1,23.0,Sunnybrook Health Sciences Centre,Lack of recruitment.,NCT02085265,enrolment,enrolment
+35,1,316.0,Eli Lilly and Company,Low likelihood of identifying a statistically significant treatment effect.,NCT02791191,own futility / lack of efficacy,own futility / lack of efficacy
+36,1,3.0,University Hospitals Cleveland Medical Center,Adverse events in 2/3 participants; study was halted but not restarted after this due to insufficnet funds as well,NCT01560585,safety / benefit-risk,safety / benefit-risk
+37,1,70.0,Eli Lilly and Company,Study terminated due to abnormal liver biochemical tests in some participants.,NCT01561430,safety / benefit-risk,safety / benefit-risk
+38,1,0.0,Ageless Regenerative Institute,company dissolved,NCT02912169,sponsor ran out of money or closed,sponsor ran out of money or closed
+39,1,81.0,Mediti Pharma Inc.,Statistical futility; totality of evidence suggests study unlikely to meet endpoint,NCT03044249,own futility / lack of efficacy,own futility / lack of efficacy
+40,1,17.0,William Charles Kreisl,Stopped due to published data regarding THK-5351 non-specificity in Tau imaging,NCT02884492,own futility / lack of efficacy,own futility / lack of efficacy
+41,1,9.0,TauRx Therapeutics Management Ltd.,This study has been terminated for administrative reasons only.,NCT01626391,operational / administrative,operational / administrative
+42,1,457.0,"Genentech, Inc.",Study was terminated during Open Label Extension period because analyses of placebo-controlled Blinded portion of study did not show any evidence of clinical efficacy or modulation of accumulation of tau PET signal at any of the doses studied.,NCT03289143,own futility / lack of efficacy,own futility / lack of efficacy
+43,1,3.0,Oregon Health and Science University,Lack of enrollment,NCT00596024,enrolment,enrolment
+44,1,9.0,"Neurotrope Bioscience, Inc.","Part 2 of study replaced by NTRP-101-202, assessing 3 doses of bryostatin.",NCT02221947,operational / administrative,operational / administrative
+45,1,240.0,Merck Sharp & Dohme LLC,Stage 1 interim analysis of efficacy met the criteria for early trial termination (futility). The trial was terminated at Stage 1; did not proceed to Stage 2.,NCT01852110,own futility / lack of efficacy,own futility / lack of efficacy
+46,2,692.0,"AbbVie (prior sponsor, Abbott)",Data obtained from the M11-427 study is not critical to the continued evaluation of ABT-126.,"NCT01676935, NCT01690195",collateral: another study's readout,collateral: another study's readout
+47,1,186.0,Pfizer,"The study was terminated October 23, 2015 as pre-specified, interim analysis futility criteria were met. The termination was not due to safety concerns.",NCT01712074,own futility / lack of efficacy,own futility / lack of efficacy
+48,1,40.0,AstraZeneca,Poor recruitment.,NCT01125683,enrolment,enrolment
+49,1,1.0,Sanofi,Insufficient expected benefit risk,NCT00602680,safety / benefit-risk,safety / benefit-risk
+50,1,50.0,"Medivation, Inc.",The study was halted after a Phase 3 study of dimebon failed to show efficacy.,NCT00704782,collateral: another study's readout,collateral: another study's readout
+51,1,34.0,United Neuroscience Ltd.,United Neuroscience has decided to terminate V203-AD-EXT study based on a treatment assignment error,NCT03531710,operational / administrative,operational / administrative
+52,1,219.0,JSW Lifesciences,Lack of Efficacy,NCT01117948,own futility / lack of efficacy,own futility / lack of efficacy
+53,1,194.0,Affiris AG,Study AFF006A was early terminated by the sponsor based on the results of study AFF006.,NCT02008513,collateral: another study's readout,collateral: another study's readout
+54,1,44.0,Avid Radiopharmaceuticals,Lower than expected enrollment,NCT02051764,enrolment,enrolment
+55,1,0.0,GemVax & Kael,The study was stopped due to protocol amendment and project name change.,NCT03959553,operational / administrative,operational / administrative
+56,1,24.0,"Aaron Ritter, MD","GE180 has limited Blood - brain barrier permeation, reducing its utility in neuroinflammation. COVID19 created supply chain issues, impacting enrollment.",NCT03702816,COVID disruption,own futility / lack of efficacy
+57,1,57.0,National Institute on Aging (NIA),AstraZeneca withdrew support for the study.,NCT01255163,other / unclassified,sponsor ran out of money or closed
+58,1,0.0,"Botanicure Co., Ltd.",The study was withdrawn before participants were enrolled.,NCT02467413,enrolment,operational / administrative
+59,1,34.0,Novartis Pharmaceuticals,Terminated by Sponsor,NCT04795466,no reason given,no reason given
+60,1,0.0,Palo Alto Veterans Institute for Research,"Funding ran out before study started, prior PI left institution.",NCT02500784,sponsor ran out of money or closed,sponsor ran out of money or closed
+61,1,0.0,FORUM Pharmaceuticals Inc,Forum has decided not to proceed with this study at this time.,NCT02246075,no reason given,no reason given
+62,1,52.0,Biogen,Study was discontinued based on futility analysis conducted on Phase 3 trials (NCT02477800 and NCT02484547) and not based on safety concerns.,NCT03639987,collateral: another study's readout,collateral: another study's readout
+63,1,0.0,Massachusetts General Hospital,Covid restrictions,NCT04263519,COVID disruption,COVID disruption
+64,1,523.0,"Janssen Research & Development, LLC",Posdinemab did not achieve statistical significance in slowing clinical decline,NCT04619420,own futility / lack of efficacy,own futility / lack of efficacy
+65,1,1.0,University of Utah,IRB administrative closure,NCT06135051,operational / administrative,operational / administrative
+66,1,12.0,Tisento Therapeutics,Due to enrollment challenges,NCT04798989,enrolment,enrolment
+67,1,49.0,HealthPartners Institute,Study will not have power to show a difference between groups.,NCT02503501,own futility / lack of efficacy,own futility / lack of efficacy
+68,1,0.0,AgeneBio,Sponsor decision,NCT05986721,no reason given,no reason given
+69,1,11.0,"Inmune Bio, Inc.",Sponsor resource allocation,NCT05522387,sponsor ran out of money or closed,sponsor ran out of money or closed
+70,1,0.0,Wake Forest University Health Sciences,protocol being rewritten and submitted as new study,NCT05006599,operational / administrative,operational / administrative
+71,1,0.0,"Inmune Bio, Inc.",MCI patients will now be enrolled in the XPro1595-AD-02 study.,NCT05321498,enrolment,operational / administrative
+72,1,0.0,AC Immune SA,decision to proceed with an optimized study design and optimized vaccine formulation,NCT04373616,operational / administrative,operational / administrative
