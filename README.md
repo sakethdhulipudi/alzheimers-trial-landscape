@@ -14,6 +14,16 @@ in full, including the parts that failed.
 **Attrition rises with phase, and the gradient is robust.** Of trials reaching a
 terminal state, the share stopped early:
 
+![Attrition by phase](attrition_by_phase.png)
+
+*Error bars are Jeffreys 95% intervals. Counts under each phase are stopped/terminal
+for the full cohort. The three definitions plotted are the ones reproducible from
+`data/ad_trial_cohort.csv`; the fourth row below (1,543 trials) predates the removal of
+12 caregiver-support trials and is kept in the table as a record of the sensitivity check.
+Phase 1 and phase 3 intervals are separated under all three definitions; phase 1 and
+phase 2 overlap slightly.*
+
+
 | cohort definition | trials | phase 1 | phase 2 | phase 3 |
 |---|---|---|---|---|
 | all AD trials | 1,543 | 13.5% | 19.8% | 28.9% |
